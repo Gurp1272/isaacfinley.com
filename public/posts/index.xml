@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Isaac&#39;s Site</title>
+    <link>https://www.isaacfinley.com/posts/</link>
+    <description>Recent content in Posts on Isaac&#39;s Site</description>
+    <image>
+      <title>Isaac&#39;s Site</title>
+      <url>https://www.isaacfinley.com/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://www.isaacfinley.com/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.146.0</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 16 Nov 2025 16:40:38 +0000</lastBuildDate>
+    <atom:link href="https://www.isaacfinley.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>https://www.isaacfinley.com/posts/my-first-post/</link>
+      <pubDate>Sun, 16 Nov 2025 16:40:38 +0000</pubDate>
+      <guid>https://www.isaacfinley.com/posts/my-first-post/</guid>
+      <description>&lt;p&gt;Hello World!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
