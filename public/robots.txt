@@ -1,3 +1,0 @@
-User-agent: *
-Disallow:
-Sitemap: https://www.isaacfinley.com/sitemap.xml
